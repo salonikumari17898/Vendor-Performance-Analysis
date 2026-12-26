@@ -1,0 +1,11 @@
+-- Vendor Performance Analysis Project
+-- SQL Queries
+-- Database: Inventory Management
+
+-- 1. Total Sales
+-- 2. Total Purchase
+-- 3. Gross Profit
+-- 4. Top 10 Vendors by Sales
+-- 5. Vendor-wise Purchase Analysis
+-- 6. Brand-wise Sales Analysis
+-- 7. Inventory Turnover Analysis
